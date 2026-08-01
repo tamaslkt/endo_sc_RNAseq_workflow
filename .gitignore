@@ -1,0 +1,6 @@
+raw_data/
+venv/
+objects/
+*.h5ad
+scvi_log/
+R_libs/
